@@ -1,0 +1,38 @@
+header{
+    min-height: 50px;
+    background: rgb(128, 216, 128);
+    display: flex;
+    /* flex-direction: row; */
+    align-items: center;
+    /* justify-content: space-around; */
+}
+
+footer{
+    min-height: 50px;
+    background: rgb(128, 216, 128);
+    display: flex;
+    /* flex-direction: row; */
+    align-items: center;
+    /* justify-content: space-around; */
+}
+
+main{
+    min-height: 1800px;
+    display: flex;
+    flex-direction: column;
+}
+
+.block1{
+    min-height: 600px;
+    background: rgb(240, 240, 180);
+}
+
+.block2{
+    min-height: 600px;
+    background: rgb(228, 172, 172);
+}
+
+.block3{
+    min-height: 600px;
+    background: rgb(223, 176, 233);
+}
